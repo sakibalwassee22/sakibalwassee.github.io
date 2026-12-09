@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakib Al-Wassee Portfolio</title>
+<meta name="description" content="Sakib Al-Wassee, Materials Science and Engineering, University of Rajshahi. Research in green synthesis of magnetite nanoparticles for water treatment, education, skills, training and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE professional: an academic homepage a supervisor or recruiter trusts at a glance
+   IDEA a well-set research CV, printed on good paper, turned into a site
+   PICTURE the research pipeline drawn as one route of four stations; yearly GPA as ruled bars
+   COLOUR white ground, ink #111827, one sober blue #1d4e89; night #0d1420 with light blue
+   TYPE IBM Plex Serif 600 for names and headings + IBM Plex Sans text
+   LAYOUT laptop: identity left, at-a-glance panel right; sections in a label column + content column; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1420);--ink:light-dark(#111827,#e5e9f0);--soft:light-dark(#4b5563,#a3adbd);--blue:light-dark(#1d4e89,#8cb8f0);--blue2:light-dark(#e9f0f8,#152238);--line:light-dark(#e3e7ed,#243044);--panel:light-dark(#f6f8fb,#111b2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{background:var(--bg);border-bottom:1px solid var(--line);position:relative;z-index:5}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;padding-block:10px}
+.brand{font-family:"IBM Plex Serif",serif;font-weight:600;font-size:18px;color:var(--ink);text-decoration:none}
+.links{display:flex;flex-wrap:wrap}
+.links a{color:var(--soft);text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 11px;border-radius:6px}
+.links a:hover{color:var(--blue);background:var(--blue2)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+</style>
+<nav class="nav" aria-label="Site">
+<div class="wrap">
+<a class="brand" href="#home">Sakib Al-Wassee</a>
+<div class="links"><a href="#profile">Profile</a><a href="#education">Education</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#training">Training</a><a href="#activities">Activities</a><a href="#contact">Contact</a></div>
+</div>
+</nav>
+
+<style>
+.hero{padding-block:clamp(40px,6vw,76px);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.id{display:flex;gap:24px;align-items:flex-start}
+.av{flex:none;width:104px;height:104px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:"IBM Plex Serif",serif;font-size:36px;font-weight:600}
+:root[data-theme=dark] .av{color:#0d1420}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .av{color:#0d1420}}
+.hero h1{font-size:clamp(36px,5vw,54px)}
+.title{font-size:18px;color:var(--blue);font-weight:500;margin:10px 0 0}
+.sum{margin:18px 0 0;color:var(--soft);max-width:38em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.p{background:var(--blue);color:var(--bg)}
+.btn.s{border:1px solid var(--line);color:var(--ink)}
+.btn:hover{filter:brightness(1.1)}
+.glance{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px 24px}
+.glance h2{font-family:"IBM Plex Sans",sans-serif;font-size:14px;font-weight:600;color:var(--soft);letter-spacing:0;margin-bottom:6px}
+.gl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px}
+.gl dt,.gl dd{padding:11px 0;border-top:1px solid var(--line);margin:0}
+.gl dt{font-family:"IBM Plex Serif",serif;font-size:22px;font-weight:600;color:var(--blue);white-space:nowrap;line-height:1.2}
+.gl dd{font-size:14.5px;color:var(--soft);align-self:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.id{flex-direction:column}.av{width:84px;height:84px;font-size:30px}}
+</style>
+<header class="hero" id="home">
+<div class="wrap">
+<div>
+<div class="id">
+<div class="av" aria-hidden="true">SA</div>
+<div>
+<h1>Sakib Al-Wassee</h1>
+<p class="title">B.Sc. Engineering, Materials Science and Engineering · University of Rajshahi</p>
+</div>
+</div>
+<p class="sum">Materials engineer focused on green synthesis and characterization of magnetic nanoparticles for water treatment. All B.Sc. Engineering examinations, project defense and viva completed; final result awaited. Research assistant at the Bio and Nanotechnology Research Laboratory since 2024, with industrial training in chemical process operation and control.</p>
+<div class="cta"><a class="btn p" href="#contact">Contact me</a><a class="btn s" href="https://www.linkedin.com/in/sakib-al-wassee-a53a9a446">LinkedIn profile</a></div>
+</div>
+<aside class="glance" aria-label="At a glance">
+<h2>At a glance</h2>
+<dl class="gl">
+<dt>3.65</dt><dd>CGPA out of 4.00, through 7th semester</dd>
+<dt>2024–</dt><dd>Undergraduate research assistant, Bio and Nanotechnology Research Laboratory</dd>
+<dt>A+</dt><dd>Industrial training grade, TICI (BCIC), 2025</dd>
+<dt>5.00</dt><dd>GPA in both HSC (2020) and SSC (2018)</dd>
+</dl>
+</aside>
+</div>
+</header>
+
+<style>
+.sec{padding-block:clamp(40px,5vw,64px);border-bottom:1px solid var(--line)}
+.sec .wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px 48px}
+.sec h2{font-size:clamp(24px,2.6vw,30px)}
+.body>*:first-child{margin-top:0}
+.muted{color:var(--soft)}
+@media(max-width:820px){.sec .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="profile">
+<div class="wrap">
+<h2>Profile</h2>
+<div class="body">
+<p style="font-size:18px;margin:0 0 14px;max-width:40em">I work on making useful nanomaterials with simple, low-impact chemistry, and on measuring them properly.</p>
+<p class="muted" style="margin:0 0 20px;max-width:44em">At the Department of Materials Science and Engineering, University of Rajshahi, my final-year project used hornwort (<em>Ceratophyllum demersum</em>) extract to synthesize magnetite (Fe3O4) nanoparticles for heavy-metal removal and dye degradation, under the supervision of Prof. Dr. Md. Anwarul Kabir Bhuiya. I have also led the organization of several department events and represented MSE in inter-department cricket.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px" class="pg">
+<div style="border-top:2px solid var(--blue);padding-top:12px"><h3 style="font-size:17px;margin-bottom:4px">Research interests</h3><p class="muted" style="margin:0">Green synthesis of nanomaterials, magnetic nanoparticles, water treatment, materials characterization</p></div>
+<div style="border-top:2px solid var(--blue);padding-top:12px"><h3 style="font-size:17px;margin-bottom:4px">Languages</h3><p class="muted" style="margin:0">Bangla (native); English, CEFR B2 (Aptis preparation course, 2018)</p></div>
+</div>
+</div>
+</div>
+</section>
+<style>@media(max-width:560px){.pg{grid-template-columns:minmax(0,1fr)!important}}</style>
+
+<style>
+.edu{display:flex;flex-direction:column}
+.er{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.er:first-child{border-top:0;padding-top:0}
+.er h3{font-size:18px}
+.er .r{text-align:right;white-space:nowrap}
+.er .r b{display:block;color:var(--blue)}
+.er p{margin:2px 0 0}
+.yrs{margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 22px}
+.yrs h3{font-family:"IBM Plex Sans",sans-serif;font-size:15px;font-weight:600;margin-bottom:12px}
+.yrow{display:grid;grid-template-columns:9em minmax(0,1fr) 3.4em;gap:14px;align-items:center;font-size:14.5px;padding:5px 0}
+.ybar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.ybar i{display:block;height:100%;background:var(--blue)}
+.yrow b{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.er{grid-template-columns:minmax(0,1fr)}.er .r{text-align:left}.yrow{grid-template-columns:7.2em minmax(0,1fr) 3.2em;font-size:13.5px}}
+</style>
+<section class="sec" id="education">
+<div class="wrap">
+<h2>Education</h2>
+<div class="body">
+<div class="edu">
+<div class="er"><div><h3>B.Sc. Engineering in Materials Science and Engineering</h3><p>University of Rajshahi, Rajshahi</p><p class="muted">All examinations, project defense and viva completed; final result awaited</p></div><div class="r"><b>CGPA 3.65 / 4.00</b><span class="muted">Session 2020–21</span></div></div>
+<div class="er"><div><h3>Higher Secondary Certificate, Science</h3><p>New Govt. Degree College, Rajshahi</p></div><div class="r"><b>GPA 5.00 / 5.00</b><span class="muted">2020</span></div></div>
+<div class="er"><div><h3>Secondary School Certificate, Science</h3><p>Shiroil Govt. High School, Rajshahi</p></div><div class="r"><b>GPA 5.00 / 5.00</b><span class="muted">2018</span></div></div>
+</div>
+<div class="yrs"><h3>B.Sc. grade points by year (out of 4.00)</h3><div id="years"></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.role{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px}
+.role h3{font-size:19px}
+.role .d{color:var(--blue);font-weight:600;white-space:nowrap}
+.proj{margin-top:22px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.proj .hd{background:var(--panel);padding:18px 22px;border-bottom:1px solid var(--line)}
+.proj .hd span{font-size:14px;color:var(--soft)}
+.proj .hd h3{font-size:clamp(18px,2vw,21px);margin-top:4px}
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:22px;gap:0;position:relative}
+.st{position:relative;padding:0 14px 0 0}
+.st .dot{width:36px;height:36px;border-radius:50%;border:2px solid var(--blue);background:var(--bg);display:grid;place-items:center;position:relative;z-index:1}
+.st .dot svg{width:18px;height:18px}
+.st::before{content:"";position:absolute;left:36px;right:0;top:17px;border-top:2px solid var(--blue);opacity:.35}
+.st:last-child::before{display:none}
+.st h4{margin:12px 0 4px;font-size:15.5px}
+.st p{margin:0;font-size:14.5px;color:var(--soft)}
+.proj ul{margin:0;padding:0 22px 22px 42px}
+.proj li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0 22px 22px}
+.tag{background:var(--blue2);color:var(--blue);border-radius:4px;padding:3px 10px;font-size:13.5px;font-weight:500}
+@media(max-width:760px){.route{grid-template-columns:minmax(0,1fr);gap:18px}.st{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 14px;padding:0}.st::before{left:17px;right:auto;top:36px;bottom:-18px;border-top:0;border-left:2px solid var(--blue)}.st h4{margin:6px 0 2px}.st p{grid-column:2}}
+@media(max-width:520px){.role{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="research">
+<div class="wrap">
+<h2>Research</h2>
+<div class="body">
+<div class="role"><h3>Undergraduate Research Assistant</h3><span class="d">2024 – Present</span>
+<p class="muted" style="margin:0;grid-column:1/-1">Bio and Nanotechnology Research Laboratory, Department of Materials Science and Engineering, University of Rajshahi · Supervisor: Prof. Dr. Md. Anwarul Kabir Bhuiya</p></div>
+<article class="proj">
+<div class="hd"><span>Final-year project · completed and defended</span>
+<h3>Eco-friendly Synthesis of Magnetite Nanoparticles Using <em>Ceratophyllum demersum</em> Extract for Heavy Metal Removal and Dye Degradation</h3></div>
+<div class="route">
+<div class="st"><div class="dot"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--blue)" aria-hidden="true"><path d="M9 17V2M9 6L5 3M9 6l4-3M9 11L4 8M9 11l5-3"/></svg></div><h4>Plant extract</h4><p>Hornwort extract as a green reducing medium</p></div>
+<div class="st"><div class="dot"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--blue)" aria-hidden="true"><path d="M6 2h6M7 2v5L3 15a1.3 1.3 0 0 0 1.2 1.8h9.6A1.3 1.3 0 0 0 15 15L11 7V2"/></svg></div><h4>Synthesis</h4><p>Magnetite (Fe3O4) nanoparticles by green synthesis</p></div>
+<div class="st"><div class="dot"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--blue)" aria-hidden="true"><path d="M1 13c3 0 3-9 6-9s3 12 6 12 2-6 4-6"/></svg></div><h4>Characterization</h4><p>UV-Vis, FTIR, TGA-DTA, FE-SEM, EDX and VSM</p></div>
+<div class="st"><div class="dot"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--blue)" aria-hidden="true"><path d="M9 1.5c3.5 4.6 5.5 7.6 5.5 10a5.5 5.5 0 0 1-11 0c0-2.4 2-5.4 5.5-10z"/></svg></div><h4>Application</h4><p>Heavy-metal removal and dye degradation in water</p></div>
+</div>
+<ul>
+<li>Synthesized magnetite nanoparticles through a plant-extract-mediated route using <em>Ceratophyllum demersum</em> extract.</li>
+<li>Characterized the optical, structural, thermal and magnetic properties of the nanoparticles with UV-Vis, FTIR, TGA-DTA, FE-SEM, EDX and VSM.</li>
+<li>Investigated the nanoparticles for removal of heavy metals and degradation of dyes in water.</li>
+<li>Completed and defended the work as the B.Sc. Engineering final-year project.</li>
+</ul>
+<div class="tags"><span class="tag">Fe3O4</span><span class="tag">Green synthesis</span><span class="tag">UV-Vis</span><span class="tag">FTIR</span><span class="tag">TGA-DTA</span><span class="tag">FE-SEM</span><span class="tag">EDX</span><span class="tag">VSM</span></div>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px}
+.sk h3{font-family:"IBM Plex Sans",sans-serif;font-size:15.5px;font-weight:600;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:4px;padding:4px 11px;font-size:14.5px}
+@media(max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="skills">
+<div class="wrap">
+<h2>Skills</h2>
+<div class="body sk">
+<div><h3>Characterization and testing</h3><div class="chips"><span class="chip">UV-Vis spectroscopy</span><span class="chip">FTIR</span><span class="chip">FESEM</span><span class="chip">VSM</span><span class="chip">Optical microscopy</span><span class="chip">Rockwell hardness testing</span></div></div>
+<div><h3>Workshop</h3><div class="chips"><span class="chip">Mechanical workshop practice</span><span class="chip">Soldering</span><span class="chip">Welding</span></div></div>
+<div><h3>Software</h3><div class="chips"><span class="chip">OriginPro</span><span class="chip">Materials Studio</span><span class="chip">AutoCAD</span><span class="chip">Microsoft Excel</span><span class="chip">Microsoft Word</span><span class="chip">Microsoft PowerPoint</span></div></div>
+<div><h3>Programming</h3><div class="chips"><span class="chip">C</span><span class="chip">C++</span></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.list{display:flex;flex-direction:column}
+.li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px;padding:14px 0;border-top:1px solid var(--line)}
+.li:first-child{border-top:0;padding-top:0}
+.li .d{color:var(--blue);font-weight:600;white-space:nowrap;font-size:15px}
+.li h3{font-family:"IBM Plex Sans",sans-serif;font-size:16.5px;font-weight:600;line-height:1.4}
+.li p{margin:2px 0 0}
+.win{display:inline-block;background:var(--blue);color:var(--bg);font-size:12.5px;font-weight:600;border-radius:4px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.sub{font-family:"IBM Plex Sans",sans-serif;font-size:15px;font-weight:600;color:var(--soft);margin:30px 0 12px}
+.body>.sub:first-child{margin-top:0}
+@media(max-width:520px){.li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="training">
+<div class="wrap">
+<h2>Training</h2>
+<div class="body list">
+<div class="li"><span class="d">Apr–May 2025</span><div><h3>Industrial Training: Industrial Process Unit Operation and Process Control Technique</h3><p class="muted">Training Institute for Chemical Industries (TICI), BCIC, Polash, Narsingdi · 4 weeks · final grade A+</p></div></div>
+<div class="li"><span class="d">Jul 2025</span><div><h3>National Seminar on Empowering Youth for Economic Revolution</h3><p class="muted">Institutional Quality Assurance Cell (IQAC), University of Rajshahi · participant</p></div></div>
+<div class="li"><span class="d">Jul 2024</span><div><h3>Workshop on Basic FESEM Training for Engineers</h3><p class="muted">Department of Biomedical Engineering, BUET · 2 days</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="activities">
+<div class="wrap">
+<h2>Activities</h2>
+<div class="body">
+<h3 class="sub">Leadership and event management · Department of Materials Science and Engineering</h3>
+<div class="list">
+<div class="li"><span class="d">Jun 2026</span><div><h3>Organizer and player, Intra-Departmental Cricket Tournament 2026 <span class="win">Champion</span></h3></div></div>
+<div class="li"><span class="d">Dec 2025</span><div><h3>Management team, 1st Alumni Program</h3><p class="muted">Organized by the Materials Science and Engineering Alumni Association</p></div></div>
+<div class="li"><span class="d">Dec 2025</span><div><h3>Organizer, Intra-Departmental Night Cricket Tournament 2025</h3></div></div>
+<div class="li"><span class="d">Nov 2025</span><div><h3>Organizer, MSE Night: Graduation and Welcome Ceremony 2025</h3></div></div>
+<div class="li"><span class="d">Dec 2022</span><div><h3>Management team, Farewell Program in honor of the MSE-14 batch</h3></div></div>
+</div>
+<h3 class="sub">Sports</h3>
+<div class="list">
+<div class="li"><span class="d">Feb 2025</span><div><h3>Inter-Department Cricket Tournament 2025</h3><p class="muted">Played for MSE against the Department of Physics</p></div></div>
+<div class="li"><span class="d">Dec 2024</span><div><h3>Intra-Departmental Cricket Tournament 2024</h3></div></div>
+<div class="li"><span class="d">Dec 2023</span><div><h3>Inter-Department Cricket Tournament 2023</h3><p class="muted">Played for MSE against the Department of Botany</p></div></div>
+<div class="li"><span class="d">Jun 2022</span><div><h3>Intra-Departmental Football Tournament 2022</h3></div></div>
+</div>
+<h3 class="sub">Volunteering</h3>
+<div class="list">
+<div class="li"><span class="d">Dec 2024</span><div><h3>Volunteer, ICRPSET-2024</h3><p class="muted">International Conference on Recent Progresses in Science, Engineering and Technology, Faculty of Engineering, University of Rajshahi</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.contact{background:var(--panel);padding-block:clamp(40px,5vw,64px)}
+.contact .wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px 48px}
+.contact h2{font-size:clamp(24px,2.6vw,30px)}
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ci{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.ci span{display:block;font-size:13.5px;color:var(--soft);margin-bottom:2px}
+.ci a,.ci p{margin:0;font-weight:600;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.ci a:hover{color:var(--blue)}
+.cp{margin-top:8px;min-height:36px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 13.5px "IBM Plex Sans",sans-serif;cursor:pointer}
+.cp:hover{border-color:var(--blue);color:var(--blue)}
+.foot{padding-block:20px;font-size:14px;color:var(--soft)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ref{display:flex;flex-direction:column;gap:4px;font-size:14.5px;line-height:1.45}
+.ref a{overflow-wrap:anywhere}
+@media(max-width:760px){.refs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact" id="contact">
+<div class="wrap">
+<h2>Contact</h2>
+<div>
+<p style="margin:0 0 18px;max-width:40em" class="muted">Open to research positions, graduate study, and engineering roles in materials, nanotechnology and process industries.</p>
+<div class="cg">
+<div class="ci"><span>Email</span><a href="mailto:sakibalwassee22@gmail.com">sakibalwassee22@gmail.com</a><button class="cp" type="button" data-copy="sakibalwassee22@gmail.com">Copy email</button></div>
+<div class="ci"><span>Phone</span><p>+880 1758-208897</p><button class="cp" type="button" data-copy="+8801758208897">Copy number</button></div>
+<div class="ci"><span>LinkedIn</span><a href="https://www.linkedin.com/in/sakib-al-wassee-a53a9a446">linkedin.com/in/sakib-al-wassee-a53a9a446</a></div>
+<div class="ci"><span>Location</span><p>Rajshahi, Bangladesh</p></div>
+</div>
+<div style="margin-top:22px;border-top:1px solid var(--line);padding-top:16px"><h3 style="font-family:'IBM Plex Sans',sans-serif;font-size:15px;font-weight:600;color:var(--soft);margin-bottom:10px">References</h3>
+<div class="refs">
+<div class="ref"><strong>Prof. Dr. Md. Anwarul Kabir Bhuiya</strong><span class="muted">Professor, Department of Materials Science and Engineering, University of Rajshahi</span><a href="mailto:mkabir@ru.ac.bd">mkabir@ru.ac.bd</a></div>
+<div class="ref"><strong>Md. Shahnawaz Parvez</strong><span class="muted">Associate Professor, Department of Materials Science and Engineering, University of Rajshahi</span><a href="mailto:msp_mse@ru.ac.bd">msp_mse@ru.ac.bd</a></div>
+<div class="ref"><strong>Md. Ashadul Islam</strong><span class="muted">Associate Professor, Department of Materials Science and Engineering, University of Rajshahi</span><a href="mailto:maislam_mse@ru.ac.bd">maislam_mse@ru.ac.bd</a></div>
+</div></div>
+</div>
+</div>
+</section>
+<footer class="foot"><div class="wrap"><span>© 2026 Sakib Al-Wassee</span><span>Department of Materials Science and Engineering, University of Rajshahi</span></div></footer>
+
+<script>
+{
+const years=[["Part-I (2021)",3.575],["Part-II (2022)",3.731],["Part-III (2023)",3.631],["Part-IV odd (2024)",3.675]];
+document.getElementById('years').innerHTML=years.map(([n,v])=>`<div class="yrow"><span>${n}</span><div class="ybar"><i style="width:${(v/4*100).toFixed(1)}%"></i></div><b>${v.toFixed(3)}</b></div>`).join('');
+for(const b of document.querySelectorAll('.cp')){
+  b.addEventListener('click',async()=>{
+    const t=b.textContent;
+    try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied';}
+    catch(e){b.textContent=b.dataset.copy;}
+    setTimeout(()=>{b.textContent=t},1800);
+  });
+}
+}
+</script>
+</body>
+</html>
